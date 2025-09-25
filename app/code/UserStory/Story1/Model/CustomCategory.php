@@ -8,6 +8,6 @@ class CustomCategory extends Category implements CustomCategoryInterface
 {
     public function getCategoryName(): string
     {
-        return $this->getName(); // fetch category name
+        return (string) ($this->getName() ?? 'Default Category'); 
     }
 }
