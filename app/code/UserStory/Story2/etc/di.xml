@@ -2,28 +2,21 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
 
-    <!-- Product Name plugin -->
+    <!-- Name plugin -->
     <type name="Magento\Catalog\Model\Product">
-        <plugin name="userstory_product_name"
+        <plugin name="userstory2_product_name"
                 type="UserStory\Story2\Plugin\ProductNamePlugin"/>
     </type>
 
-    <!-- Footer copyright -->
-    <type name="Magento\Theme\Block\Html\Footer">
-        <plugin name="userstory_footer"
-                type="UserStory\Story2\Plugin\FooterPlugin"/>
+    <!-- Price plugin -->
+    <type name="Magento\Catalog\Pricing\Price\FinalPrice">
+        <plugin name="userstory2_product_price"
+                type="UserStory\Story2\Plugin\ProductPricePlugin"/>
     </type>
 
-    <!-- Welcome message -->
-    <type name="Magento\Theme\Block\Html\Header">
-        <plugin name="userstory_header"
-                type="UserStory\Story2\Plugin\FooterPlugin"/>
+    <!-- Logo plugin -->
+    <type name="Magento\Catalog\Block\Product\ListProduct">
+        <plugin name="userstory2_product_logo"
+                type="UserStory\Story2\Plugin\ProductLogoPlugin"/>
     </type>
-
-    <!-- Breadcrumb -->
-    <type name="Magento\Theme\Block\Html\Breadcrumbs">
-        <plugin name="userstory_breadcrumbs"
-                type="UserStory\Story2\Plugin\BreadcrumbsPlugin"/>
-    </type>
-
 </config>
