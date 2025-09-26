@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Training\VirtualTypeExample2\Model;
 
-class WarehouseManagementExtended extends \Training\WarehouseManagement\Model\WarehouseManagement
+class WarehouseManagementExtended 
 {
     protected function getAllWarehouses(): array
     {
@@ -21,7 +21,7 @@ class WarehouseManagementExtended extends \Training\WarehouseManagement\Model\Wa
             ]
         ];
 
-        return array_merge(parent::getAllWarehouses(), $extraWarehouses);
+        return array_merge($extraWarehouses);
     }
 
     /**
