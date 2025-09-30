@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Catalog\Model\Product\Type\Price">
+        <plugin name="story18_catalog_price_adjuster" 
+                type="UserStory\Story18\Plugin\PriceAdjuster" 
+                sortOrder="10"/>
+    </type>
+
+    <type name="Magento\Quote\Model\Quote\Item\ToOrderItem">
+        <plugin name="story18_quote_price_adjuster" 
+                type="UserStory\Story18\Plugin\QuoteItemAdjuster" 
+                sortOrder="10"/>
+    </type>
+</config>

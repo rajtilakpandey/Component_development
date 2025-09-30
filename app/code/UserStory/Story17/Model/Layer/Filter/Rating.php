@@ -65,36 +65,7 @@ class Rating extends AbstractFilter
      * @param RequestInterface $request
      * @return $this
      */
-    // public function apply(RequestInterface $request)
-    // {
-    //     $ratingKey = $request->getParam($this->getRequestVar());
-        
-    //     if (empty($ratingKey) || !isset($this->ratingRanges[$ratingKey])) {
-    //         return $this;
-    //     }
-
-    //     $fromPercent = $this->ratingRanges[$ratingKey]['from'];
-
-    //     // Apply the filter using an inner join on the rating aggregation table
-    //     $this->getLayer()->getProductCollection()->getSelect()
-    //         ->joinInner(
-    //             ['rating_agg' => $this->ratingCollectionFactory->create()->getTable('rating_option_vote_aggregated')],
-    //             "e.entity_id = rating_agg.entity_pk_value",
-    //             []
-    //         )
-    //         ->where("rating_agg.percent >= ?", $fromPercent);
-
-    //     $state = $this->_createItem(
-    //         $this->ratingRanges[$ratingKey]['label'],
-    //         $ratingKey
-    //     );
-
-    //     $this->getLayer()->getState()->addFilter($state);
-
-    //     return $this;
-    // }
-
-    // ...
+    
 public function apply(RequestInterface $request)
 {
     $ratingKey = $request->getParam($this->getRequestVar());
