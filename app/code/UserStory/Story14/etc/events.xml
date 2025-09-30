@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="catalog_product_save_after">
+        <observer name="story14_check_low_stock" instance="UserStory\Story14\Observer\CheckLowStock" />
+    </event>
+
+    <event name="story14_product_low_inventory">
+        <observer name="story14_send_notification" instance="UserStory\Story14\Observer\SendLowStockNotification" />
+    </event>
+</config>

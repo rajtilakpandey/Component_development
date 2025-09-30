@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="story14_tab" translate="label" sortOrder="10">
+            <label>Story14</label>
+        </tab>
+        <section id="story14_general" translate="label" sortOrder="130" showInDefault="1" showInWebsite="1" showInStore="1">
+            <class>separator-top</class>
+            <label>General</label>
+            <tab>story14_tab</tab>
+            <resource>UserStory_Story14::config</resource>
+            <group id="general_config" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General Configuration</label>
+                <field id="low_stock_threshold" translate="label" type="text" sortOrder="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Low Stock Threshold</label>
+                    <comment>The quantity at which a product is considered to have low stock.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
