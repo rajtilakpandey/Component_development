@@ -1,0 +1,13 @@
+<?php
+$viewModel = $block->getViewModel();
+?>
+
+<div class="template">
+    <?php if ($viewModel->isEnabled()): ?>
+        <h1><?= $block->escapeHtml(__('Module Enabled')) ?></h1>
+        <h2><?= $block->escapeHtml(__('Display Text:')) ?></h2>
+        <p><?= $block->escapeHtml($viewModel->getDisplayTextConfig()) ?></p>
+    <?php else: ?>
+        <h1><?= $block->escapeHtml(__('Module Disabled')) ?></h1>
+    <?php endif; ?>
+</div>

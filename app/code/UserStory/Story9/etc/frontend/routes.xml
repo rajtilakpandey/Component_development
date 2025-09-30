@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
     <router id="standard">
-        <route id="story9" frontName="story9">
+        <route id="us9" frontName="us9">
             <module name="UserStory_Story9"/>
         </route>
     </router>

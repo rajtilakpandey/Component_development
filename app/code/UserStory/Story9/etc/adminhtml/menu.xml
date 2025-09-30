@@ -1,18 +1,7 @@
 <?xml version="1.0"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
     <menu>
-        <add id="UserStory_Story9::top_level" 
-             title="UserStory Story9" 
-             module="UserStory_Story9" 
-             sortOrder="90" 
-             resource="UserStory_Story9::top_level"/>
-
-        <add id="UserStory_Story9::display_page" 
-             title="Display Config Text" 
-             module="UserStory_Story9" 
-             sortOrder="10" 
-             action="story9/display/text" 
-             resource="UserStory_Story9::display_page" 
-             parent="UserStory_Story9::top_level"/>
+        <add id="UserStory_Story9::main_menu" title="Story9" module="UserStory_Story9" sortOrder="99" resource="UserStory_Story9::main_menu"/>
+        <add id="UserStory_Story9::submenu" title="Display Text" module="UserStory_Story9" sortOrder="10" parent="UserStory_Story9::main_menu" action="story9/index/index" resource="UserStory_Story9::submenu"/>
     </menu>
 </config>
