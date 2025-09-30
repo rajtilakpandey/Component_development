@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <virtualType name="UserStoryRatingFilter" type="UserStory\Story17\Model\Layer\Filter\Rating">
+        <arguments>
+            <argument name="layer" xsi:type="object">Magento\Catalog\Model\Layer\Resolver</argument>
+        </arguments>
+    </virtualType>
+
+    <type name="Magento\Catalog\Model\Layer\FilterList">
+        <plugin name="add_story17_rating_filter" 
+                type="UserStory\Story17\Plugin\FilterListPlugin" 
+                sortOrder="1" />
+    </type>
+</config>

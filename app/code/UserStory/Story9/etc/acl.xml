@@ -3,13 +3,11 @@
     <acl>
         <resources>
             <resource id="Magento_Backend::admin">
-                <resource id="UserStory_Story9::top_level" title="UserStory Story9" sortOrder="90">
-                    <resource id="UserStory_Story9::display_page" title="Display Config Text" sortOrder="10"/>
-                    <resource id="UserStory_Story9::config" title="Configuration" sortOrder="90">
-                        <resource id="UserStory_Story9::config_general" title="General Config" sortOrder="10"/>
-                    </resource>
+                <resource id="Vendor_Story9::main_menu" title="Story9 Module" sortOrder="50">
+                    <resource id="Vendor_Story9::config" title="Story9 Tab Configuration" sortOrder="10"/>
+                    <resource id="Vendor_Story9::view_frontend" title="View Frontend Page" sortOrder="20"/>
                 </resource>
-            </resource>
+                </resource>
         </resources>
-        </acl>
+    </acl>
 </config>
