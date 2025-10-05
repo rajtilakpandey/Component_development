@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="userstory_story22_popup" resource="default" engine="innodb" comment="UserStory Story22 Popup Table">
+        <column xsi:type="int" name="popup_id" padding="10" unsigned="true" nullable="false" identity="true"
+                comment="Popup ID"/>
+        <column xsi:type="varchar" name="title" length="255" nullable="false" comment="Popup Title"/>
+        <column xsi:type="text" name="content" nullable="true" comment="Popup Content"/>
+        <column xsi:type="smallint" name="is_active" padding="5" unsigned="true" nullable="false" identity="false"
+                default="0" comment="Is Popup Active"/>
+        <column xsi:type="timestamp" name="creation_time" on_update="false" nullable="false" default="CURRENT_TIMESTAMP"
+                comment="Creation Time"/>
+        <column xsi:type="timestamp" name="update_time" on_update="true" nullable="false" default="CURRENT_TIMESTAMP"
+                comment="Update Time"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="popup_id"/>
+        </constraint>
+    </table>
+</schema>

@@ -31,3 +31,28 @@ class Index extends \Magento\Framework\App\Action\Action
         return $page;
     }
 }
+
+
+// <?php
+// namespace Training\DiDemo\Controller\Test;
+
+// use Magento\Framework\App\Action\Action;
+// use Magento\Framework\App\Action\Context;
+// use Magento\Framework\App\ObjectManager;
+// use Training\DiDemo\Model\Greeting;
+
+// class Index extends Action
+// {
+//     public function __construct(Context $context)
+//     {
+//         parent::__construct($context);
+//     }
+
+//     public function execute()
+//     {
+//         // Get instance of Greeting using Object Manager directly
+//         $greeting = ObjectManager::getInstance()->get(Greeting::class);
+//         echo $greeting->getMessage();
+//         exit;
+//     }
+// }

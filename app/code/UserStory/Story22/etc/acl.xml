@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+    <acl>
+        <resources>
+            <resource id="Magento_Backend::admin">
+                <resource id="UserStory_Story22::story22" title="UserStory" sortOrder="100">
+                    <resource id="UserStory_Story22::popup" title="Story22 Popups" sortOrder="10" />
+                </resource>
+            </resource>
+        </resources>
+    </acl>
+</config>

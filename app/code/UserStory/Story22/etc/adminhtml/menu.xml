@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="UserStory_Story22::story22" title="UserStory" module="UserStory_Story22" sortOrder="100" resource="UserStory_Story22::story22"/>
+        <add id="UserStory_Story22::popup" title="Story22 Popups" module="UserStory_Story22" sortOrder="10" parent="UserStory_Story22::story22" action="userstory_story22/popup" resource="UserStory_Story22::popup"/>
+    <add id="UserStory_Story22::popup_test" title="Test Page" module="UserStory_Story22" sortOrder="20" parent="UserStory_Story22::story22" action="userstory_story22/popup/test" resource="UserStory_Story22::popup"/>
+    <add id="UserStory_Story22::popup_newphtml" title="New Popup (PHTML)" module="UserStory_Story22" sortOrder="30" parent="UserStory_Story22::story22" action="userstory_story22/popup/newphtml" resource="UserStory_Story22::popup"/>
+    </menu>
+</config>

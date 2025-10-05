@@ -1,0 +1,27 @@
+<h2>Add New Popup (PHTML)</h2>
+<form action="<?= $block->getUrl('userstory_story22/popup/save') ?>" method="post">
+    <input type="hidden" name="form_key" value="<?= $block->getFormKey() ?>" />
+    <fieldset class="admin__fieldset">
+        <div class="admin__field">
+            <label class="admin__field-label" for="title"><span>Title</span></label>
+            <div class="admin__field-control">
+                <input class="admin__control-text" type="text" id="title" name="title" />
+            </div>
+        </div>
+        <div class="admin__field">
+            <label class="admin__field-label" for="content"><span>Content</span></label>
+            <div class="admin__field-control">
+                <textarea class="admin__control-textarea" id="content" name="content"></textarea>
+            </div>
+        </div>
+        <div class="admin__field">
+            <label class="admin__field-label" for="is_active"><span>Enable Popup</span></label>
+            <div class="admin__field-control">
+                <input type="checkbox" id="is_active" name="is_active" value="1" />
+            </div>
+        </div>
+    </fieldset>
+    <div class="page-actions">
+        <button type="submit" class="action-primary"><span>Save</span></button>
+    </div>
+</form>

@@ -1,0 +1,31 @@
+<?php
+/** @var \UserStory\Story22\Block\Popup $block */
+$popup = $block->getActivePopup();
+if ($popup && $popup->getId()) {
+?>
+<div id="userstory-popup" style="display:none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999;">
+    <div class="popup-content" style="position: relative; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #fff; padding: 20px; max-width: 500px;">
+        <a href="#" class="close-popup" style="position: absolute; top: 10px; right: 10px; font-size: 20px; text-decoration: none;">&times;</a>
+        <h2><?php echo $block->escapeHtml($popup->getTitle()); ?></h2>
+        <div><?php echo $block->escapeHtml($popup->getContent()); ?></div>
+    </div>
+</div>
+
+<script>
+require(['jquery', 'jquery/jquery.cookie'], function($){
+    $(document).ready(function(){
+        if ($.cookie('userstory_popup_closed') !== 'true') {
+            $('#userstory-popup').show();
+        }
+
+        $('.close-popup').on('click', function(e){
+            e.preventDefault();
+            $('#userstory-popup').hide();
+            $.cookie('userstory_popup_closed', 'true', { expires: 1, path: '/' });
+        });
+    });
+});
+</script>
+<?php
+}
+?>
