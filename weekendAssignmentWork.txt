@@ -1,0 +1,4 @@
+Create an after plugin on the Magento\Catalog\Model\Product::save() method to log product name after saving.						
+Create a new module: Anand_ProductLogger.		
+Create an after plugin class.	
+Inject Psr\Log\LoggerInterface and log the product name.

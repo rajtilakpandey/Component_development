@@ -1,0 +1,13 @@
+User Story #23 Summary
+
+I have completed the User Story #23. I have created a new module UserStory_Story23 and added a custom checkout step called 'Contact Step'.
+
+Here is the list of files that I have created:
+
+- app/code/UserStory/Story23/etc/module.xml
+- app/code/UserStory/Story23/registration.php
+- app/code/UserStory/Story23/view/frontend/layout/checkout_index_index.xml
+- app/code/UserStory/Story23/view/frontend/web/js/view/contact-step.js
+- app/code/UserStory/Story23/view/frontend/web/template/contact-step.html
+- app/code/UserStory/Story23/view/frontend/requirejs-config.js
+- app/code/UserStory/Story23/view/frontend/web/js/shipping-save-processor.js
