@@ -1,0 +1,27 @@
+//
+//  Override for Magic360 Icon
+//  _____________________________________________
+
+.fotorama__nav__frame--magic360 {
+    // Find the image tag within the 360 thumbnail frame
+    .fotorama__img {
+        // Hide the default 360 icon completely
+        visibility: hidden;
+        position: relative;
+
+        // Replace it with our own image using a pseudo-element
+        &::after {
+            content: '';
+            visibility: visible;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('../images/static_360_thumbnail.jpg');
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    }
+}
