@@ -1,0 +1,6 @@
+<?php
+/** @var \UserStory\Story24\ViewModel\Config $viewModel */
+$viewModel = $block->getViewModel();
+$config = $viewModel->getConfig();
+?>
+<div id="story24-config" data-mage-init='{"userstory-story24-config": <?php echo json_encode($config) ?>}'></div>
